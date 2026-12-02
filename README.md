@@ -44,7 +44,7 @@ source ~/.bashrc
 ``` -->
 As we recommend `base` to be deactivated, to activate it, you will need to source it
 ```bash 
-source /ibex/user/$USER/mambaforge/bin/activate 
+source /ibex/user/$USER/miniforge/bin/activate 
 ```
 
 
